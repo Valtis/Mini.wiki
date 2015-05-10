@@ -26,16 +26,16 @@ Modelit ja kontrollerit on testattu rspecillä. Testeillä on pyritty testaamaan
 
 # Työaikakirjanpito
 
-15.3: Projektin aloittelua. Käyttäjät ja sessiot. n. 5h
-23.3: AWS:n kanssa tappelua. Kuvien lataus, kuvat profiilisivulle. n. 5h 
-3.4: Kaveruustoiminto. n. 5h
-4.4: Näkyvyys. n 2h.
-11.4 Kuva-albumi. n 3h
-12.4 Kommentit. n. 1h
-13.4 Roolin vaihtelu, bannit. N. 1h
-18.4 Testejä, ulkonäköä. N 2h
-8.5 Profiilisivulle testit, profiilisivun ulkoasun pienoista parantelemista. N. 2.5h
-9.5 Testit albumeille ja kuvasivulle. Hienoista ulkoasun parantelua. Vihdoin ja viimein testikattavuus githubiin. N. 3.5h
-10.5 Viimeistelyä, wiki. N 1h
+15.3: Projektin aloittelua. Käyttäjät ja sessiot. n. 5h  
+23.3: AWS:n kanssa tappelua. Kuvien lataus, kuvat profiilisivulle. n. 5h  
+3.4: Kaveruustoiminto. n. 5h  
+4.4: Näkyvyys. n 2h.  
+11.4 Kuva-albumi. n 3h  
+12.4 Kommentit. n. 1h  
+13.4 Roolin vaihtelu, bannit. N. 1h  
+18.4 Testejä, ulkonäköä. N 2h  
+8.5 Profiilisivulle testit, profiilisivun ulkoasun pienoista parantelemista. N. 2.5h  
+9.5 Testit albumeille ja kuvasivulle. Hienoista ulkoasun parantelua. Vihdoin ja viimein testikattavuus githubiin. N. 3.5h  
+10.5 Viimeistelyä, wiki. N 1h  
 
 Yhteensä n. 31h
